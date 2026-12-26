@@ -1,0 +1,1359 @@
+{
+  "source": "https://github.com/morluto/rea",
+  "upstreamVersion": "7.1.0",
+  "mobileVersion": "1.0.0",
+  "totalTools": 193,
+  "tools": [
+    {
+      "name": "inspect_android_jni_bindings",
+      "family": "android",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect android jni bindings.",
+      "cliCommand": "npx -y rea-agents@latest inspect-android-jni-bindings <target> --json"
+    },
+    {
+      "name": "inspect_android_manifest",
+      "family": "android",
+      "tier": "on_device",
+      "description": "Decode binary AndroidManifest.xml (AXML): package, SDK versions, permissions, exported components, debug/backup flags.",
+      "cliCommand": "npx -y rea-agents@latest inspect-android-manifest <target> --json"
+    },
+    {
+      "name": "inspect_android_package",
+      "family": "android",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect android package.",
+      "cliCommand": "npx -y rea-agents@latest inspect-android-package <target> --json"
+    },
+    {
+      "name": "inspect_apk_signature",
+      "family": "android",
+      "tier": "on_device",
+      "description": "Verify APK v1 (JAR META-INF) and APK Signing Block v2/v3 signatures, X.509 certificates, and SHA-256 digests.",
+      "cliCommand": "npx -y rea-agents@latest inspect-apk-signature <target> --json"
+    },
+    {
+      "name": "inspect_dex_bytecode",
+      "family": "android",
+      "tier": "on_device",
+      "description": "Parse Dalvik Executable (DEX) headers, checksums, string/type/field/method/class counts, and suspicious APIs.",
+      "cliCommand": "npx -y rea-agents@latest inspect-dex-bytecode <target> --json"
+    },
+    {
+      "name": "compare_application_versions",
+      "family": "application",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for compare application versions.",
+      "cliCommand": "npx -y rea-agents@latest compare-application-versions <target> --json"
+    },
+    {
+      "name": "compare_javascript_export_shapes",
+      "family": "application",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for compare javascript export shapes.",
+      "cliCommand": "npx -y rea-agents@latest compare-javascript-export-shapes <target> --json"
+    },
+    {
+      "name": "inspect_binary_diff",
+      "family": "application",
+      "tier": "on_device",
+      "description": "Compare two artifacts side-by-side: hash delta, byte similarity, entropy delta, strings/URLs diff, and APK permission diff.",
+      "cliCommand": "npx -y rea-agents@latest inspect-binary-diff <target> --json"
+    },
+    {
+      "name": "compare_source_to_bundle",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for compare source to bundle.",
+      "cliCommand": "npx -y rea-agents@latest compare-source-to-bundle <target> --json"
+    },
+    {
+      "name": "compare_static_and_observed_endpoints",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for compare static and observed endpoints.",
+      "cliCommand": "npx -y rea-agents@latest compare-static-and-observed-endpoints <target> --json"
+    },
+    {
+      "name": "compare_wasm_interfaces",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for compare wasm interfaces.",
+      "cliCommand": "npx -y rea-agents@latest compare-wasm-interfaces <target> --json"
+    },
+    {
+      "name": "inspect_api_contract",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect api contract.",
+      "cliCommand": "npx -y rea-agents@latest inspect-api-contract <target> --json"
+    },
+    {
+      "name": "inspect_archive_members",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Browse and extract entries from ZIP, APK, AAB, JAR, WAR, EAR, TAR, TAR.GZ, AR, DEB, NUPKG, VSIX, and HAP archives.",
+      "cliCommand": "npx -y rea-agents@latest inspect-archive-members <target> --json"
+    },
+    {
+      "name": "inspect_cargo_manifest",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect cargo manifest.",
+      "cliCommand": "npx -y rea-agents@latest inspect-cargo-manifest <target> --json"
+    },
+    {
+      "name": "inspect_deb_package",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect deb package.",
+      "cliCommand": "npx -y rea-agents@latest inspect-deb-package <target> --json"
+    },
+    {
+      "name": "inspect_desktop_application",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect desktop application.",
+      "cliCommand": "npx -y rea-agents@latest inspect-desktop-application <target> --json"
+    },
+    {
+      "name": "inspect_erlang_beam",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect erlang beam.",
+      "cliCommand": "npx -y rea-agents@latest inspect-erlang-beam <target> --json"
+    },
+    {
+      "name": "inspect_evm_bytecode",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Disassemble Ethereum Virtual Machine bytecode opcodes and extract 4-byte PUSH4 function selectors.",
+      "cliCommand": "npx -y rea-agents@latest inspect-evm-bytecode <target> --json"
+    },
+    {
+      "name": "inspect_evm_interface",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect evm interface.",
+      "cliCommand": "npx -y rea-agents@latest inspect-evm-interface <target> --json"
+    },
+    {
+      "name": "inspect_evtx_archive",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect evtx archive.",
+      "cliCommand": "npx -y rea-agents@latest inspect-evtx-archive <target> --json"
+    },
+    {
+      "name": "inspect_gguf_model",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Inspect GGUF AI model headers, version, tensor counts, and key-value metadata without loading weights.",
+      "cliCommand": "npx -y rea-agents@latest inspect-gguf-model <target> --json"
+    },
+    {
+      "name": "inspect_go_binary",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect go binary.",
+      "cliCommand": "npx -y rea-agents@latest inspect-go-binary <target> --json"
+    },
+    {
+      "name": "inspect_godot_pck",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Inspect Godot PCK archive headers, engine version, and embedded resource inventory.",
+      "cliCommand": "npx -y rea-agents@latest inspect-godot-pck <target> --json"
+    },
+    {
+      "name": "inspect_gpu_code_objects",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect gpu code objects.",
+      "cliCommand": "npx -y rea-agents@latest inspect-gpu-code-objects <target> --json"
+    },
+    {
+      "name": "inspect_il2cpp_metadata",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Decode Unity IL2CPP global-metadata.dat versions 24-39, section table counts, and string literals.",
+      "cliCommand": "npx -y rea-agents@latest inspect-il2cpp-metadata <target> --json"
+    },
+    {
+      "name": "inspect_labview_artifact",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect labview artifact.",
+      "cliCommand": "npx -y rea-agents@latest inspect-labview-artifact <target> --json"
+    },
+    {
+      "name": "inspect_maven_gradle_metadata",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect maven gradle metadata.",
+      "cliCommand": "npx -y rea-agents@latest inspect-maven-gradle-metadata <target> --json"
+    },
+    {
+      "name": "inspect_model_artifact",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect model artifact.",
+      "cliCommand": "npx -y rea-agents@latest inspect-model-artifact <target> --json"
+    },
+    {
+      "name": "inspect_nuget_nupkg",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect nuget nupkg.",
+      "cliCommand": "npx -y rea-agents@latest inspect-nuget-nupkg <target> --json"
+    },
+    {
+      "name": "inspect_oci_image_layout",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect oci image layout.",
+      "cliCommand": "npx -y rea-agents@latest inspect-oci-image-layout <target> --json"
+    },
+    {
+      "name": "inspect_packet_capture",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect packet capture.",
+      "cliCommand": "npx -y rea-agents@latest inspect-packet-capture <target> --json"
+    },
+    {
+      "name": "inspect_packet_fields",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect packet fields.",
+      "cliCommand": "npx -y rea-agents@latest inspect-packet-fields <target> --json"
+    },
+    {
+      "name": "inspect_playwright_trace",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect playwright trace.",
+      "cliCommand": "npx -y rea-agents@latest inspect-playwright-trace <target> --json"
+    },
+    {
+      "name": "inspect_python_pyc",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect python pyc.",
+      "cliCommand": "npx -y rea-agents@latest inspect-python-pyc <target> --json"
+    },
+    {
+      "name": "inspect_python_wheel",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect python wheel.",
+      "cliCommand": "npx -y rea-agents@latest inspect-python-wheel <target> --json"
+    },
+    {
+      "name": "inspect_rust_binary",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect rust binary.",
+      "cliCommand": "npx -y rea-agents@latest inspect-rust-binary <target> --json"
+    },
+    {
+      "name": "inspect_safetensors_model",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Inspect Safetensors JSON header declarations, tensor shapes, dtypes, and total parameter count safely.",
+      "cliCommand": "npx -y rea-agents@latest inspect-safetensors-model <target> --json"
+    },
+    {
+      "name": "inspect_sqlite_database",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Inspect SQLite header metadata, page size, encoding, version, and embedded CREATE TABLE/INDEX schemas.",
+      "cliCommand": "npx -y rea-agents@latest inspect-sqlite-database <target> --json"
+    },
+    {
+      "name": "inspect_vsix_package",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect vsix package.",
+      "cliCommand": "npx -y rea-agents@latest inspect-vsix-package <target> --json"
+    },
+    {
+      "name": "inspect_wasm_artifact",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect wasm artifact.",
+      "cliCommand": "npx -y rea-agents@latest inspect-wasm-artifact <target> --json"
+    },
+    {
+      "name": "inspect_wasm_module",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Parse WebAssembly binary sections, decoded imports/exports, memory limits, and custom section names.",
+      "cliCommand": "npx -y rea-agents@latest inspect-wasm-module <target> --json"
+    },
+    {
+      "name": "inspect_web_network_capture",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect web network capture.",
+      "cliCommand": "npx -y rea-agents@latest inspect-web-network-capture <target> --json"
+    },
+    {
+      "name": "inspect_with_objdump",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect with objdump.",
+      "cliCommand": "npx -y rea-agents@latest inspect-with-objdump <target> --json"
+    },
+    {
+      "name": "inspect_yara_matches",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect yara matches.",
+      "cliCommand": "npx -y rea-agents@latest inspect-yara-matches <target> --json"
+    },
+    {
+      "name": "scan_ioc_signatures",
+      "family": "artifact",
+      "tier": "on_device",
+      "description": "Scan binaries and scripts with built-in IOC/secret/API-key/crypto rules plus custom regex and hex patterns.",
+      "cliCommand": "npx -y rea-agents@latest scan-ioc-signatures <target> --json"
+    },
+    {
+      "name": "analyze_web_bundle",
+      "family": "browser",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for analyze web bundle.",
+      "cliCommand": "npx -y rea-agents@latest analyze-web-bundle <target> --json"
+    },
+    {
+      "name": "export_web_scripts",
+      "family": "browser",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for export web scripts.",
+      "cliCommand": "npx -y rea-agents@latest export-web-scripts <target> --json"
+    },
+    {
+      "name": "inspect_har_capture",
+      "family": "browser",
+      "tier": "on_device",
+      "description": "Parse saved HTTP Archive (HAR) captures: domains, status breakdown, request latencies, headers, and bodies.",
+      "cliCommand": "npx -y rea-agents@latest inspect-har-capture <target> --json"
+    },
+    {
+      "name": "analyze_javascript_application",
+      "family": "electron",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for analyze javascript application.",
+      "cliCommand": "npx -y rea-agents@latest analyze-javascript-application <target> --json"
+    },
+    {
+      "name": "inspect_electron_fuses",
+      "family": "electron",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect electron fuses.",
+      "cliCommand": "npx -y rea-agents@latest inspect-electron-fuses <target> --json"
+    },
+    {
+      "name": "inspect_electron_page",
+      "family": "electron",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect electron page.",
+      "cliCommand": "npx -y rea-agents@latest inspect-electron-page <target> --json"
+    },
+    {
+      "name": "inspect_javascript_bundle",
+      "family": "electron",
+      "tier": "on_device",
+      "description": "Extract API routes, fetch/axios/ws endpoints, IPC channels, imports/exports, and hardcoded secrets from JS/HTML/Electron.",
+      "cliCommand": "npx -y rea-agents@latest inspect-javascript-bundle <target> --json"
+    },
+    {
+      "name": "inspect_firmware_regions",
+      "family": "firmware",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect firmware regions.",
+      "cliCommand": "npx -y rea-agents@latest inspect-firmware-regions <target> --json"
+    },
+    {
+      "name": "inspect_dart_aot",
+      "family": "flutter",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect dart aot.",
+      "cliCommand": "npx -y rea-agents@latest inspect-dart-aot <target> --json"
+    },
+    {
+      "name": "inspect_flutter_app",
+      "family": "flutter",
+      "tier": "on_device",
+      "description": "Detect Flutter libapp.so/libflutter.so ABIs, Dart AOT snapshot markers, and embedded assets inside an APK.",
+      "cliCommand": "npx -y rea-agents@latest inspect-flutter-app <target> --json"
+    },
+    {
+      "name": "inspect_v8_code_cache",
+      "family": "javascript-runtime",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect v8 code cache.",
+      "cliCommand": "npx -y rea-agents@latest inspect-v8-code-cache <target> --json"
+    },
+    {
+      "name": "inspect_web_event_listeners",
+      "family": "javascript-runtime",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect web event listeners.",
+      "cliCommand": "npx -y rea-agents@latest inspect-web-event-listeners <target> --json"
+    },
+    {
+      "name": "compare_managed_members",
+      "family": "managed",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for compare managed members.",
+      "cliCommand": "npx -y rea-agents@latest compare-managed-members <target> --json"
+    },
+    {
+      "name": "inspect_baml",
+      "family": "managed",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect baml.",
+      "cliCommand": "npx -y rea-agents@latest inspect-baml <target> --json"
+    },
+    {
+      "name": "inspect_managed_artifact",
+      "family": "managed",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect managed artifact.",
+      "cliCommand": "npx -y rea-agents@latest inspect-managed-artifact <target> --json"
+    },
+    {
+      "name": "inspect_managed_members",
+      "family": "managed",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect managed members.",
+      "cliCommand": "npx -y rea-agents@latest inspect-managed-members <target> --json"
+    },
+    {
+      "name": "inspect_managed_native_boundaries",
+      "family": "managed",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect managed native boundaries.",
+      "cliCommand": "npx -y rea-agents@latest inspect-managed-native-boundaries <target> --json"
+    },
+    {
+      "name": "inventory_managed_features",
+      "family": "managed",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inventory managed features.",
+      "cliCommand": "npx -y rea-agents@latest inventory-managed-features <target> --json"
+    },
+    {
+      "name": "recover_protobuf_descriptors",
+      "family": "managed",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for recover protobuf descriptors.",
+      "cliCommand": "npx -y rea-agents@latest recover-protobuf-descriptors <target> --json"
+    },
+    {
+      "name": "inspect_apple_ips",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect apple ips.",
+      "cliCommand": "npx -y rea-agents@latest inspect-apple-ips <target> --json"
+    },
+    {
+      "name": "inspect_binary_hardening",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect binary hardening.",
+      "cliCommand": "npx -y rea-agents@latest inspect-binary-hardening <target> --json"
+    },
+    {
+      "name": "inspect_binary_layout",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect binary layout.",
+      "cliCommand": "npx -y rea-agents@latest inspect-binary-layout <target> --json"
+    },
+    {
+      "name": "inspect_byte_entropy",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect byte entropy.",
+      "cliCommand": "npx -y rea-agents@latest inspect-byte-entropy <target> --json"
+    },
+    {
+      "name": "inspect_devicetree",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect devicetree.",
+      "cliCommand": "npx -y rea-agents@latest inspect-devicetree <target> --json"
+    },
+    {
+      "name": "inspect_dwarf_units",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect dwarf units.",
+      "cliCommand": "npx -y rea-agents@latest inspect-dwarf-units <target> --json"
+    },
+    {
+      "name": "inspect_elf_binary",
+      "family": "native",
+      "tier": "on_device",
+      "description": "Inspect ELF32/ELF64 headers, program/section tables, symbols, dynamic deps, hardening (NX/PIE/RELRO), Go/Rust build info.",
+      "cliCommand": "npx -y rea-agents@latest inspect-elf-binary <target> --json"
+    },
+    {
+      "name": "inspect_elf_debug_link",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect elf debug link.",
+      "cliCommand": "npx -y rea-agents@latest inspect-elf-debug-link <target> --json"
+    },
+    {
+      "name": "inspect_elf_dependencies",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect elf dependencies.",
+      "cliCommand": "npx -y rea-agents@latest inspect-elf-dependencies <target> --json"
+    },
+    {
+      "name": "inspect_elf_notes",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect elf notes.",
+      "cliCommand": "npx -y rea-agents@latest inspect-elf-notes <target> --json"
+    },
+    {
+      "name": "inspect_elf_unwind_ranges",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect elf unwind ranges.",
+      "cliCommand": "npx -y rea-agents@latest inspect-elf-unwind-ranges <target> --json"
+    },
+    {
+      "name": "inspect_entropy_map",
+      "family": "native",
+      "tier": "on_device",
+      "description": "Compute Shannon entropy (0-8 bits/byte) across file chunks to detect packed, compressed, or encrypted regions.",
+      "cliCommand": "npx -y rea-agents@latest inspect-entropy-map <target> --json"
+    },
+    {
+      "name": "inspect_esp_nvs",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect esp nvs.",
+      "cliCommand": "npx -y rea-agents@latest inspect-esp-nvs <target> --json"
+    },
+    {
+      "name": "inspect_file_strings",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect file strings.",
+      "cliCommand": "npx -y rea-agents@latest inspect-file-strings <target> --json"
+    },
+    {
+      "name": "inspect_firmware_architecture_candidates",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect firmware architecture candidates.",
+      "cliCommand": "npx -y rea-agents@latest inspect-firmware-architecture-candidates <target> --json"
+    },
+    {
+      "name": "inspect_firmware_mmio",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect firmware mmio.",
+      "cliCommand": "npx -y rea-agents@latest inspect-firmware-mmio <target> --json"
+    },
+    {
+      "name": "inspect_firmware_vector_table",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect firmware vector table.",
+      "cliCommand": "npx -y rea-agents@latest inspect-firmware-vector-table <target> --json"
+    },
+    {
+      "name": "inspect_kernel_module",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect kernel module.",
+      "cliCommand": "npx -y rea-agents@latest inspect-kernel-module <target> --json"
+    },
+    {
+      "name": "inspect_macho_binary",
+      "family": "native",
+      "tier": "on_device",
+      "description": "Inspect macOS/iOS thin & universal Mach-O binaries, CPU architectures, load commands, linked dylibs, code signature.",
+      "cliCommand": "npx -y rea-agents@latest inspect-macho-binary <target> --json"
+    },
+    {
+      "name": "inspect_macho_function_starts",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect macho function starts.",
+      "cliCommand": "npx -y rea-agents@latest inspect-macho-function-starts <target> --json"
+    },
+    {
+      "name": "inspect_native_exports",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect native exports.",
+      "cliCommand": "npx -y rea-agents@latest inspect-native-exports <target> --json"
+    },
+    {
+      "name": "inspect_native_initializers",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect native initializers.",
+      "cliCommand": "npx -y rea-agents@latest inspect-native-initializers <target> --json"
+    },
+    {
+      "name": "inspect_pe_binary",
+      "family": "native",
+      "tier": "on_device",
+      "description": "Inspect Windows PE/DLL/EXE DOS+COFF+Optional headers, sections, entropy, ASLR/DEP/CFG flags, data directories, .NET detection.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pe-binary <target> --json"
+    },
+    {
+      "name": "inspect_pe_certificates",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect pe certificates.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pe-certificates <target> --json"
+    },
+    {
+      "name": "inspect_pe_imports",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect pe imports.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pe-imports <target> --json"
+    },
+    {
+      "name": "inspect_pe_load_config",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect pe load config.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pe-load-config <target> --json"
+    },
+    {
+      "name": "inspect_pe_overlay",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect pe overlay.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pe-overlay <target> --json"
+    },
+    {
+      "name": "inspect_pe_resources",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect pe resources.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pe-resources <target> --json"
+    },
+    {
+      "name": "inspect_pe_unwind_ranges",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect pe unwind ranges.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pe-unwind-ranges <target> --json"
+    },
+    {
+      "name": "inspect_provisioning_profile",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect provisioning profile.",
+      "cliCommand": "npx -y rea-agents@latest inspect-provisioning-profile <target> --json"
+    },
+    {
+      "name": "inspect_recorded_crash",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect recorded crash.",
+      "cliCommand": "npx -y rea-agents@latest inspect-recorded-crash <target> --json"
+    },
+    {
+      "name": "inspect_uniffi_library",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect uniffi library.",
+      "cliCommand": "npx -y rea-agents@latest inspect-uniffi-library <target> --json"
+    },
+    {
+      "name": "inspect_windows_minidump",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect windows minidump.",
+      "cliCommand": "npx -y rea-agents@latest inspect-windows-minidump <target> --json"
+    },
+    {
+      "name": "inspect_windows_shortcut",
+      "family": "native",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect windows shortcut.",
+      "cliCommand": "npx -y rea-agents@latest inspect-windows-shortcut <target> --json"
+    },
+    {
+      "name": "inspect_nettrace",
+      "family": "pcap",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect nettrace.",
+      "cliCommand": "npx -y rea-agents@latest inspect-nettrace <target> --json"
+    },
+    {
+      "name": "inspect_analysis_settings",
+      "family": "session",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect analysis settings.",
+      "cliCommand": "npx -y rea-agents@latest inspect-analysis-settings <target> --json"
+    },
+    {
+      "name": "update_analysis_settings",
+      "family": "session",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for update analysis settings.",
+      "cliCommand": "npx -y rea-agents@latest update-analysis-settings <target> --json"
+    },
+    {
+      "name": "inspect_uefi_firmware",
+      "family": "uefi",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect uefi firmware.",
+      "cliCommand": "npx -y rea-agents@latest inspect-uefi-firmware <target> --json"
+    },
+    {
+      "name": "inspect_uefi_nvram",
+      "family": "uefi",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect uefi nvram.",
+      "cliCommand": "npx -y rea-agents@latest inspect-uefi-nvram <target> --json"
+    },
+    {
+      "name": "inspect_analysis_view",
+      "family": "views",
+      "tier": "on_device",
+      "description": "REA 7.1.0 analysis tool for inspect analysis view.",
+      "cliCommand": "npx -y rea-agents@latest inspect-analysis-view <target> --json"
+    },
+    {
+      "name": "inspect_android_class",
+      "family": "android",
+      "tier": "hybrid",
+      "description": "Inspect one exact Android class\\",
+      "cliCommand": "npx -y rea-agents@latest inspect-android-class <target> --json"
+    },
+    {
+      "name": "inspect_android_method",
+      "family": "android",
+      "tier": "hybrid",
+      "description": "REA 7.1.0 analysis tool for inspect android method.",
+      "cliCommand": "npx -y rea-agents@latest inspect-android-method <target> --json"
+    },
+    {
+      "name": "extract_firmware",
+      "family": "firmware",
+      "tier": "hybrid",
+      "description": "REA 7.1.0 analysis tool for extract firmware.",
+      "cliCommand": "npx -y rea-agents@latest extract-firmware <target> --json"
+    },
+    {
+      "name": "extract_uefi_firmware",
+      "family": "uefi",
+      "tier": "hybrid",
+      "description": "REA 7.1.0 analysis tool for extract uefi firmware.",
+      "cliCommand": "npx -y rea-agents@latest extract-uefi-firmware <target> --json"
+    },
+    {
+      "name": "capture_adb_screen",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "Capture one frame of the device screen as a PNG (`screencap -p` through exec-out, no device-side file) into a caller-selected output directory, digesting it and reporting its dimensions. No recording or interaction.",
+      "cliCommand": "npx -y rea-agents@latest capture-adb-screen <target> --json"
+    },
+    {
+      "name": "inspect_adb_client",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "Inspect the caller-selected adb client: resolved binary, version, and install path. Never contacts devices and never starts the adb server. REA never installs platform tools; select a binary with REA_ADB_PATH (absolute) or adb on PATH.",
+      "cliCommand": "npx -y rea-agents@latest inspect-adb-client <target> --json"
+    },
+    {
+      "name": "inspect_adb_device",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect adb device.",
+      "cliCommand": "npx -y rea-agents@latest inspect-adb-device <target> --json"
+    },
+    {
+      "name": "inspect_adb_display",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect adb display.",
+      "cliCommand": "npx -y rea-agents@latest inspect-adb-display <target> --json"
+    },
+    {
+      "name": "inspect_adb_package",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect adb package.",
+      "cliCommand": "npx -y rea-agents@latest inspect-adb-package <target> --json"
+    },
+    {
+      "name": "inspect_adb_window",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect adb window.",
+      "cliCommand": "npx -y rea-agents@latest inspect-adb-window <target> --json"
+    },
+    {
+      "name": "list_adb_devices",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for list adb devices.",
+      "cliCommand": "npx -y rea-agents@latest list-adb-devices <target> --json"
+    },
+    {
+      "name": "list_adb_directory",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for list adb directory.",
+      "cliCommand": "npx -y rea-agents@latest list-adb-directory <target> --json"
+    },
+    {
+      "name": "list_adb_features",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "List the device's declared hardware and software features (`pm list features`) for device fingerprinting. Read-only.",
+      "cliCommand": "npx -y rea-agents@latest list-adb-features <target> --json"
+    },
+    {
+      "name": "list_adb_packages",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "List installed packages on one device with each base APK's device path, optionally scoped to third-party or system packages. Paths are device filesystem paths, not host-local. Read-only.",
+      "cliCommand": "npx -y rea-agents@latest list-adb-packages <target> --json"
+    },
+    {
+      "name": "list_adb_processes",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "List running processes exactly as `ps -A` reports them: user, pid, ppid, rss, state, and name. Useful for pairing with instrumentation lanes. Read-only.",
+      "cliCommand": "npx -y rea-agents@latest list-adb-processes <target> --json"
+    },
+    {
+      "name": "list_adb_services",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "List the device's binder services with their interfaces (`service list`). Read-only.",
+      "cliCommand": "npx -y rea-agents@latest list-adb-services <target> --json"
+    },
+    {
+      "name": "read_adb_logcat",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "Read a bounded dump of the device log (`logcat -d -t`) for one buffer, optionally restricted to a process id. No streaming, no clearing; the newest lines are kept when the count cap trims. Read-only.",
+      "cliCommand": "npx -y rea-agents@latest read-adb-logcat <target> --json"
+    },
+    {
+      "name": "read_adb_setting",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "Read one settings value (`settings get`) from the system, secure, or global namespace. Absent keys report the device's own null observation. Read-only; writing settings is not exposed.",
+      "cliCommand": "npx -y rea-agents@latest read-adb-setting <target> --json"
+    },
+    {
+      "name": "resolve_adb_packages",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "Find installed packages by case-insensitive package-name substring and return each base APK device path. Pass an exact returned name to pull_adb_package to retrieve its base and split APKs. Read-only.",
+      "cliCommand": "npx -y rea-agents@latest resolve-adb-packages <target> --json"
+    },
+    {
+      "name": "start_adb_activity",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for start adb activity.",
+      "cliCommand": "npx -y rea-agents@latest start-adb-activity <target> --json"
+    },
+    {
+      "name": "start_adb_app",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for start adb app.",
+      "cliCommand": "npx -y rea-agents@latest start-adb-app <target> --json"
+    },
+    {
+      "name": "stop_adb_app",
+      "family": "adb",
+      "tier": "remote_bridge",
+      "description": "Force-stop every process of one package (`am force-stop`), ending a dynamic-analysis run. A device-mutating tool; it succeeds whether or not the package had running processes.",
+      "cliCommand": "npx -y rea-agents@latest stop-adb-app <target> --json"
+    },
+    {
+      "name": "search_android_classes",
+      "family": "android",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for search android classes.",
+      "cliCommand": "npx -y rea-agents@latest search-android-classes <target> --json"
+    },
+    {
+      "name": "trace_android_references",
+      "family": "android",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for trace android references.",
+      "cliCommand": "npx -y rea-agents@latest trace-android-references <target> --json"
+    },
+    {
+      "name": "decode_android_resources",
+      "family": "apktool",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for decode android resources.",
+      "cliCommand": "npx -y rea-agents@latest decode-android-resources <target> --json"
+    },
+    {
+      "name": "inspect_apktool_client",
+      "family": "apktool",
+      "tier": "remote_bridge",
+      "description": "Inspect the caller-selected apktool launcher: resolved command, selection source, and version. Decodes nothing. REA never installs Apktool or Java; select a launcher with REA_APKTOOL_COMMAND (absolute) or apktool on PATH.",
+      "cliCommand": "npx -y rea-agents@latest inspect-apktool-client <target> --json"
+    },
+    {
+      "name": "build_reconstruction_obligation_ledger",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for build reconstruction obligation ledger.",
+      "cliCommand": "npx -y rea-agents@latest build-reconstruction-obligation-ledger <target> --json"
+    },
+    {
+      "name": "evaluate_reconstruction_coverage",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for evaluate reconstruction coverage.",
+      "cliCommand": "npx -y rea-agents@latest evaluate-reconstruction-coverage <target> --json"
+    },
+    {
+      "name": "project_android_application_graph",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for project android application graph.",
+      "cliCommand": "npx -y rea-agents@latest project-android-application-graph <target> --json"
+    },
+    {
+      "name": "project_apple_application_graph",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for project apple application graph.",
+      "cliCommand": "npx -y rea-agents@latest project-apple-application-graph <target> --json"
+    },
+    {
+      "name": "project_harmony_application_graph",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for project harmony application graph.",
+      "cliCommand": "npx -y rea-agents@latest project-harmony-application-graph <target> --json"
+    },
+    {
+      "name": "read_guidance_section",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "Retrieve a section selected by search_guidance from the installed REA guidance bundle. Reports stale locators and unavailable bundles explicitly. Returns documentation, not target observations or Evidence.",
+      "cliCommand": "npx -y rea-agents@latest read-guidance-section <target> --json"
+    },
+    {
+      "name": "search_guidance",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for search guidance.",
+      "cliCommand": "npx -y rea-agents@latest search-guidance <target> --json"
+    },
+    {
+      "name": "trace_application_feature",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for trace application feature.",
+      "cliCommand": "npx -y rea-agents@latest trace-application-feature <target> --json"
+    },
+    {
+      "name": "trace_javascript_semantics",
+      "family": "application",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for trace javascript semantics.",
+      "cliCommand": "npx -y rea-agents@latest trace-javascript-semantics <target> --json"
+    },
+    {
+      "name": "decode_solidity_abi_payload",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for decode solidity abi payload.",
+      "cliCommand": "npx -y rea-agents@latest decode-solidity-abi-payload <target> --json"
+    },
+    {
+      "name": "get_dashboards_by_uid",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for get dashboards by uid.",
+      "cliCommand": "npx -y rea-agents@latest get-dashboards-by-uid <target> --json"
+    },
+    {
+      "name": "list_cutter_sessions",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for list cutter sessions.",
+      "cliCommand": "npx -y rea-agents@latest list-cutter-sessions <target> --json"
+    },
+    {
+      "name": "open_binary",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for open binary.",
+      "cliCommand": "npx -y rea-agents@latest open-binary <target> --json"
+    },
+    {
+      "name": "read_bytes",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for read bytes.",
+      "cliCommand": "npx -y rea-agents@latest read-bytes <target> --json"
+    },
+    {
+      "name": "record_build_consent",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for record build consent.",
+      "cliCommand": "npx -y rea-agents@latest record-build-consent <target> --json"
+    },
+    {
+      "name": "search_bytes",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for search bytes.",
+      "cliCommand": "npx -y rea-agents@latest search-bytes <target> --json"
+    },
+    {
+      "name": "trace_crash",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "Correlate a crash symptom with static call and reference evidence plus optional process capture observations.",
+      "cliCommand": "npx -y rea-agents@latest trace-crash <target> --json"
+    },
+    {
+      "name": "verify_reconstruction",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "Evaluate a finite reconstruction specification against retained Evidence comparisons without broadening pass results into global equivalence claims.",
+      "cliCommand": "npx -y rea-agents@latest verify-reconstruction <target> --json"
+    },
+    {
+      "name": "verify_solidity_metadata",
+      "family": "artifact",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for verify solidity metadata.",
+      "cliCommand": "npx -y rea-agents@latest verify-solidity-metadata <target> --json"
+    },
+    {
+      "name": "capture_browser_scenario",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for capture browser scenario.",
+      "cliCommand": "npx -y rea-agents@latest capture-browser-scenario <target> --json"
+    },
+    {
+      "name": "capture_web_screenshot",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "Capture the current visible viewport of one configured page as an inline, content-addressed PNG artifact. The operation never scrolls, navigates, or evaluates page JavaScript.",
+      "cliCommand": "npx -y rea-agents@latest capture-web-screenshot <target> --json"
+    },
+    {
+      "name": "compare_web_captures",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for compare web captures.",
+      "cliCommand": "npx -y rea-agents@latest compare-web-captures <target> --json"
+    },
+    {
+      "name": "compare_web_screenshots",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for compare web screenshots.",
+      "cliCommand": "npx -y rea-agents@latest compare-web-screenshots <target> --json"
+    },
+    {
+      "name": "inspect_web_page",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "Passively inspect one selected page target through CDP without evaluating JavaScript, navigating, clicking, closing, or mutating the page. If no origin filter is supplied, capture is scoped to the target\\",
+      "cliCommand": "npx -y rea-agents@latest inspect-web-page <target> --json"
+    },
+    {
+      "name": "list_browser_targets",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for list browser targets.",
+      "cliCommand": "npx -y rea-agents@latest list-browser-targets <target> --json"
+    },
+    {
+      "name": "observe_web_session",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for observe web session.",
+      "cliCommand": "npx -y rea-agents@latest observe-web-session <target> --json"
+    },
+    {
+      "name": "trace_web_module_imports",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for trace web module imports.",
+      "cliCommand": "npx -y rea-agents@latest trace-web-module-imports <target> --json"
+    },
+    {
+      "name": "trace_web_source_location",
+      "family": "browser",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for trace web source location.",
+      "cliCommand": "npx -y rea-agents@latest trace-web-source-location <target> --json"
+    },
+    {
+      "name": "capture_electron_scenario",
+      "family": "electron",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for capture electron scenario.",
+      "cliCommand": "npx -y rea-agents@latest capture-electron-scenario <target> --json"
+    },
+    {
+      "name": "list_electron_targets",
+      "family": "electron",
+      "tier": "remote_bridge",
+      "description": "List every Electron file:// page target from a selected loopback CDP endpoint. Local file paths are canonicalized after symlink resolution. Selecting an endpoint exposes every eligible target and its local path metadata.",
+      "cliCommand": "npx -y rea-agents@latest list-electron-targets <target> --json"
+    },
+    {
+      "name": "list_javascript_runtime_targets",
+      "family": "electron",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for list javascript runtime targets.",
+      "cliCommand": "npx -y rea-agents@latest list-javascript-runtime-targets <target> --json"
+    },
+    {
+      "name": "observe_javascript_runtime",
+      "family": "electron",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for observe javascript runtime.",
+      "cliCommand": "npx -y rea-agents@latest observe-javascript-runtime <target> --json"
+    },
+    {
+      "name": "recover_javascript_sources",
+      "family": "electron",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for recover javascript sources.",
+      "cliCommand": "npx -y rea-agents@latest recover-javascript-sources <target> --json"
+    },
+    {
+      "name": "decode_signal_recording",
+      "family": "firmware",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for decode signal recording.",
+      "cliCommand": "npx -y rea-agents@latest decode-signal-recording <target> --json"
+    },
+    {
+      "name": "inspect_signal_decoders",
+      "family": "firmware",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect signal decoders.",
+      "cliCommand": "npx -y rea-agents@latest inspect-signal-decoders <target> --json"
+    },
+    {
+      "name": "close_frida_session",
+      "family": "frida",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for close frida session.",
+      "cliCommand": "npx -y rea-agents@latest close-frida-session <target> --json"
+    },
+    {
+      "name": "list_frida_devices",
+      "family": "frida",
+      "tier": "remote_bridge",
+      "description": "List Frida devices currently available to this host, optionally connecting to the caller-selected remote Frida endpoint. Remote authentication options are used for this call only and are never returned or recorded.",
+      "cliCommand": "npx -y rea-agents@latest list-frida-devices <target> --json"
+    },
+    {
+      "name": "list_frida_processes",
+      "family": "frida",
+      "tier": "remote_bridge",
+      "description": "List processes observed on a selected Frida device or caller-supplied remote endpoint. A remote connection is closed after discovery; authentication values are never returned or recorded.",
+      "cliCommand": "npx -y rea-agents@latest list-frida-processes <target> --json"
+    },
+    {
+      "name": "start_frida_session",
+      "family": "frida",
+      "tier": "remote_bridge",
+      "description": "Attach Frida to one selected process or spawn one selected target. Spawned targets remain paused until resume_frida_session, allowing scripts to load before execution. Closing a session detaches instrumentation; it does not kill the target.",
+      "cliCommand": "npx -y rea-agents@latest start-frida-session <target> --json"
+    },
+    {
+      "name": "observe_web_execution",
+      "family": "javascript-runtime",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for observe web execution.",
+      "cliCommand": "npx -y rea-agents@latest observe-web-execution <target> --json"
+    },
+    {
+      "name": "decompile_jeb_item",
+      "family": "jeb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for decompile jeb item.",
+      "cliCommand": "npx -y rea-agents@latest decompile-jeb-item <target> --json"
+    },
+    {
+      "name": "inspect_jeb_client",
+      "family": "jeb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect jeb client.",
+      "cliCommand": "npx -y rea-agents@latest inspect-jeb-client <target> --json"
+    },
+    {
+      "name": "list_jeb_units",
+      "family": "jeb",
+      "tier": "remote_bridge",
+      "description": "List project units by stable unit path and type, with optional wildcard filter, parent restriction, and pagination. The engine caps pages at 100 units; a full page reports partial coverage because more units may exist. Read-only.",
+      "cliCommand": "npx -y rea-agents@latest list-jeb-units <target> --json"
+    },
+    {
+      "name": "open_jeb_project",
+      "family": "jeb",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for open jeb project.",
+      "cliCommand": "npx -y rea-agents@latest open-jeb-project <target> --json"
+    },
+    {
+      "name": "decompile_jvm_artifact",
+      "family": "jvm",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for decompile jvm artifact.",
+      "cliCommand": "npx -y rea-agents@latest decompile-jvm-artifact <target> --json"
+    },
+    {
+      "name": "inspect_jvm_decompiler",
+      "family": "jvm",
+      "tier": "remote_bridge",
+      "description": "Inspect the local Vineflower command, selection source, and version without decompiling an artifact. Select REA_VINEFLOWER_COMMAND (absolute executable) or vineflower on PATH. REA installs neither Vineflower nor Java.",
+      "cliCommand": "npx -y rea-agents@latest inspect-jvm-decompiler <target> --json"
+    },
+    {
+      "name": "import_managed_reconstruction",
+      "family": "managed",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for import managed reconstruction.",
+      "cliCommand": "npx -y rea-agents@latest import-managed-reconstruction <target> --json"
+    },
+    {
+      "name": "project_managed_application_graph",
+      "family": "managed",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for project managed application graph.",
+      "cliCommand": "npx -y rea-agents@latest project-managed-application-graph <target> --json"
+    },
+    {
+      "name": "verify_managed_native_boundaries",
+      "family": "managed",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for verify managed native boundaries.",
+      "cliCommand": "npx -y rea-agents@latest verify-managed-native-boundaries <target> --json"
+    },
+    {
+      "name": "close_gdb_session",
+      "family": "native",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for close gdb session.",
+      "cliCommand": "npx -y rea-agents@latest close-gdb-session <target> --json"
+    },
+    {
+      "name": "close_rizin_debug_session",
+      "family": "native",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for close rizin debug session.",
+      "cliCommand": "npx -y rea-agents@latest close-rizin-debug-session <target> --json"
+    },
+    {
+      "name": "inspect_kernel_build_config",
+      "family": "native",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect kernel build config.",
+      "cliCommand": "npx -y rea-agents@latest inspect-kernel-build-config <target> --json"
+    },
+    {
+      "name": "start_gdb_session",
+      "family": "native",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for start gdb session.",
+      "cliCommand": "npx -y rea-agents@latest start-gdb-session <target> --json"
+    },
+    {
+      "name": "start_rizin_debug_session",
+      "family": "native",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for start rizin debug session.",
+      "cliCommand": "npx -y rea-agents@latest start-rizin-debug-session <target> --json"
+    },
+    {
+      "name": "inspect_pcap_capture",
+      "family": "pcap",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect pcap capture.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pcap-capture <target> --json"
+    },
+    {
+      "name": "inspect_pcap_client",
+      "family": "pcap",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for inspect pcap client.",
+      "cliCommand": "npx -y rea-agents@latest inspect-pcap-client <target> --json"
+    },
+    {
+      "name": "check_build_task",
+      "family": "session",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for check build task.",
+      "cliCommand": "npx -y rea-agents@latest check-build-task <target> --json"
+    },
+    {
+      "name": "close_build_computer",
+      "family": "session",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for close build computer.",
+      "cliCommand": "npx -y rea-agents@latest close-build-computer <target> --json"
+    },
+    {
+      "name": "export_build_environment",
+      "family": "session",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for export build environment.",
+      "cliCommand": "npx -y rea-agents@latest export-build-environment <target> --json"
+    },
+    {
+      "name": "export_environment_bundle",
+      "family": "session",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for export environment bundle.",
+      "cliCommand": "npx -y rea-agents@latest export-environment-bundle <target> --json"
+    },
+    {
+      "name": "start_build_capture",
+      "family": "session",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for start build capture.",
+      "cliCommand": "npx -y rea-agents@latest start-build-capture <target> --json"
+    },
+    {
+      "name": "start_build_computer",
+      "family": "session",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for start build computer.",
+      "cliCommand": "npx -y rea-agents@latest start-build-computer <target> --json"
+    },
+    {
+      "name": "stop_build_capture",
+      "family": "session",
+      "tier": "remote_bridge",
+      "description": "REA 7.1.0 analysis tool for stop build capture.",
+      "cliCommand": "npx -y rea-agents@latest stop-build-capture <target> --json"
+    }
+  ]
+}
